@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tautomer-review"
+version = "0.1.0"
+description = "Compare molecular shortlists for two query drawings on a fixed ECFP4 index"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["rdkit>=2026.3.3"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["cheminformatics", "tautomerism", "similarity", "ECFP4", "RDKit"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.scripts]
+tautomer-review = "tautomer_review.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tautomer_review = ["demo.csv", "py.typed"]
+
