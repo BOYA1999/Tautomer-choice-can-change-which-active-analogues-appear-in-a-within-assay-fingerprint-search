@@ -1,0 +1,5 @@
+# Install the matching CPU or CUDA build explicitly first. See DEPENDENCIES.md.
+torch==2.11.0
+transformers==5.10.2
+tokenizers==0.22.2
+safetensors==0.8.0

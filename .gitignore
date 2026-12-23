@@ -1,223 +1,169 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
-*$py.class
-
-# C extensions
-*.so
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# PyInstaller
-#   Usually these files are written by a python script from a template
-#   before PyInstaller builds the exe, so as to inject date/other infos into it.
-*.manifest
-*.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py.cover
-*.lcov
-.hypothesis/
-.pytest_cache/
-cover/
-
-# Translations
-*.mo
-*.pot
-
-# Django stuff:
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# Flask stuff:
-instance/
-.webassets-cache
-
-# Scrapy stuff:
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
-# PyBuilder
-.pybuilder/
-target/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
-# pyenv
-#   For a library or package, you might want to ignore these files since the code is
-#   intended to run in multiple environments; otherwise, check them in:
-# .python-version
-
-# pipenv
-#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
-#   However, in case of collaboration, if having platform-specific dependencies or dependencies
-#   having no cross-platform support, pipenv may install dependencies that don't work, or not
-#   install all needed dependencies.
-# Pipfile.lock
-
-# uv
-#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
-#   This is especially recommended for binary packages to ensure reproducibility, and is more
-#   commonly ignored for libraries.
-# uv.lock
-
-# poetry
-#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
-#   This is especially recommended for binary packages to ensure reproducibility, and is more
-#   commonly ignored for libraries.
-#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
-# poetry.lock
-# poetry.toml
-
-# pdm
-#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
-#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
-#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
-# pdm.lock
-# pdm.toml
-.pdm-python
-.pdm-build/
-
-# pixi
-#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
-# pixi.lock
-#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
-#   in the .venv directory. It is recommended not to include this directory in version control.
-.pixi/*
-!.pixi/config.toml
-
-# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
-__pypackages__/
-
-# Celery stuff
-celerybeat-schedule*
-celerybeat.pid
-
-# Redis
-*.rdb
-*.aof
-*.pid
-
-# RabbitMQ
-mnesia/
-rabbitmq/
-rabbitmq-data/
-
-# ActiveMQ
-activemq-data/
-
-# SageMath parsed files
-*.sage.py
-
-# Environments
-.env
-.envrc
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
-# Conda environments
-conda-meta/
-
-# Spyder project settings
-.spyderproject
-.spyproject
-
-# Rope project settings
-.ropeproject
-
-# mkdocs/Zensical documentation
-/site
-
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pyre type checker
-.pyre/
-
-# pytype static type analyzer
-.pytype/
-
-# Cython debug symbols
-cython_debug/
-
-# PyCharm
-#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
-#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
-#   and can be added to the global gitignore or merged into this file.  For a more nuclear
-#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
-# .idea/
-
-# Abstra
-#   Abstra is an AI-powered process automation framework.
-#   Ignore directories containing user credentials, local state, and settings.
-#   Learn more at https://abstra.io/docs
-.abstra/
-
-# Visual Studio Code
-#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore that
-#   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
-#   and can be added to the global gitignore or merged into this file. However, if you prefer, you
-#   could uncomment the following to ignore the entire vscode folder
-# .vscode/
-# Temporary file for partial code execution
-tempCodeRunnerFile.py
-
-# Ruff stuff:
-.ruff_cache/
-
-# PyPI configuration file
-.pypirc
-
-# Marimo
-marimo/_static/
-marimo/_lsp/
-__marimo__/
-
-# Streamlit
-.streamlit/secrets.toml
+# Ignore new paths by default. Review any addition before allowing its exact path.
+*
+!*/
+!/.gitignore
+!/DEPENDENCIES.md
+!/LICENSE
+!/README.md
+!/af10/README.md
+!/af10/check_case.py
+!/af10/replay_case.py
+!/af2/README.md
+!/af2/benchmark/code/06_download_inputs.py
+!/af2/benchmark/code/11_build_library.py
+!/af2/benchmark/code/12b_subset.py
+!/af2/benchmark/code/13_fp.py
+!/af2/benchmark/code/14_study1.py
+!/af2/benchmark/code/14a_scaffold.py
+!/af2/benchmark/code/15_study2.py
+!/af2/benchmark/code/16_analysis.py
+!/af2/benchmark/code/17_chembl_stats.py
+!/af2/benchmark/code/34_chembl_pairs.py
+!/af2/benchmark/code/35_examples.py
+!/af2/benchmark/code/36_paired_preprocessing.py
+!/af2/benchmark/code/37_index_stress.py
+!/af2/benchmark/code/39_structure_checks.py
+!/af2/benchmark/code/40_neighbours_when_first.py
+!/af2/benchmark/code/41_complete_candidates.py
+!/af2/benchmark/code/42_deposited_neighbours.py
+!/af2/benchmark/code/43_matched_preprocessing.py
+!/af2/benchmark/code/44_threshold_coverage.py
+!/af2/benchmark/code/45_drawing_keys.py
+!/af2/benchmark/code/46_cutoff_ties.py
+!/af2/benchmark/code/47_verify_source_rows.py
+!/af2/benchmark/code/lib_core.py
+!/af2/benchmark/code/pooling.py
+!/af2/benchmark/code/query_inputs.py
+!/af2/benchmark/code/rank_exact.py
+!/af2/benchmark/code/retrieval.py
+!/af2/code/01_select.py
+!/af2/code/02_structures.py
+!/af2/code/03_search.py
+!/af2/code/04_attribution.py
+!/af2/code/05_summary.py
+!/af2/code/06_source_check.py
+!/af2/code/07_thresholds.py
+!/af2/code/08_budget.py
+!/af2/code/09_repeat.py
+!/af2/code/10_dependence.py
+!/af2/code/12_robustness.py
+!/af2/code/14_parent_controls.py
+!/af2/code/lib_core.py
+!/af2/external/01_stream.py
+!/af2/external/02_reference.py
+!/af2/external/03_screen.py
+!/af2/external/04_prepare.py
+!/af2/external/05_rank.py
+!/af2/external/06_stats.py
+!/af2/external/07_source_check.py
+!/af2/external/08_independent.py
+!/af2/external/11_overlap.py
+!/af2/pack_fingerprints.py
+!/af2/patent_intervals.py
+!/af2/prepare_inputs.py
+!/af2/run_replay.py
+!/af2/sensitivity.py
+!/af4/README.md
+!/af4/decision/code/bridge.py
+!/af4/decision/code/decisions.py
+!/af4/decision/code/overlap.py
+!/af4/decision/code/summarise.py
+!/af4/decision/code/tie_ranks.py
+!/af4/decision/code/verify.py
+!/af4/model_files.json
+!/af4/publication/code/fig146.py
+!/af4/publication/code/fig23.py
+!/af4/publication/code/fig57.py
+!/af4/publication/code/fig89.py
+!/af4/publication/code/style8.py
+!/af4/publication/schro/place.py
+!/af4/render.py
+!/af4/replay.py
+!/af4/study/analyse.py
+!/af4/study/check.py
+!/af4/study/details.py
+!/af4/study/embed.py
+!/af4/study/fingerprints.py
+!/af4/study/outcomes.py
+!/af4/study/prepare.py
+!/af4/study/rank.py
+!/af4/study/tokenizer_example.py
+!/af6/R10_work/code/anchor.py
+!/af6/R10_work/code/cohorts.py
+!/af6/R10_work/code/extract.py
+!/af6/R10_work/code/figure.py
+!/af6/R10_work/code/paired_checks.py
+!/af6/R10_work/code/registry.py
+!/af6/R10_work/code/summarise.py
+!/af6/R10_work/code/verify_inputs.py
+!/af6/R10_work/metrics/check_r9.py
+!/af6/R10_work/metrics/chemistry.py
+!/af6/R10_work/metrics/dedup.py
+!/af6/R10_work/metrics/evaluate.py
+!/af6/R10_work/metrics/ties.py
+!/af6/R10_work/metrics/validate.py
+!/af6/R10_work/models/embed_patents.py
+!/af6/R10_work/provenance/check_dgat2.py
+!/af6/R10_work/provenance/check_nlrp3.py
+!/af6/R10_work/stress/stress.py
+!/af6/R11_work/check/verify.py
+!/af6/R11_work/extension/rerank.py
+!/af6/R11_work/extension/select_extension.py
+!/af6/R11_work/extension/summarise.py
+!/af6/R11_work/features/bind.py
+!/af6/R11_work/features/build.py
+!/af6/R11_work/features/capture.py
+!/af6/R11_work/homology/homology.py
+!/af6/R11_work/overlay/render.py
+!/af6/R11_work/structures/build_coordinates.py
+!/af6/R11_work/structures/compare.py
+!/af6/R11_work/structures/summarise.py
+!/af6/R11_work/validation/chemical.py
+!/af6/R11_work/validation/figure11.py
+!/af6/R11_work/validation/panels.py
+!/af6/R11_work/validation/related.py
+!/af6/README.md
+!/af6/replay.py
+!/af8/README.md
+!/af8/audit/verify.py
+!/af8/case/audit.py
+!/af8/chem/contexts.py
+!/af8/chem/features.py
+!/af8/chem/summarise.py
+!/af8/edge/run.py
+!/af8/edge/stats.py
+!/af8/policy/policy.py
+!/af8/policy/source_audit.py
+!/af8/policy/strict.py
+!/af8/policy/ties.py
+!/af8/replay.py
+!/af8/report/figure12.py
+!/af8/resolution/resolution.py
+!/af8/transfer/policy_subsets.py
+!/af8/transfer/proximity.py
+!/af8/transfer/retention.py
+!/af8/transfer/transport.py
+!/check_inputs.py
+!/requirements-models.txt
+!/requirements-plots.txt
+!/requirements.txt
+!/software/LICENSE
+!/software/MANIFEST.in
+!/software/README.md
+!/software/pyproject.toml
+!/software/src/tautomer_review/__init__.py
+!/software/src/tautomer_review/__main__.py
+!/software/src/tautomer_review/_version.py
+!/software/src/tautomer_review/chemistry.py
+!/software/src/tautomer_review/cli.py
+!/software/src/tautomer_review/core.py
+!/software/src/tautomer_review/demo.csv
+!/software/src/tautomer_review/io.py
+!/software/src/tautomer_review/py.typed
+!/software/src/tautomer_review/ranking.py
+!/software/src/tautomer_review/report.py
+!/software/tests/test_chemistry.py
+!/software/tests/test_report.py
+!/software/tests/test_review.py
+!/software/validation/validate_preparation.py
+!/software/validation/validate_r13.py

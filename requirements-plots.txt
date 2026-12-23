@@ -1,0 +1,5 @@
+# Optional plots only. See the PyMuPDF licensing note in DEPENDENCIES.md.
+matplotlib==3.10.8
+Pillow==11.3.0
+PyMuPDF==1.27.2.3
+tokenizers==0.22.2
